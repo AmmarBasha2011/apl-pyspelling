@@ -1,20 +1,20 @@
 {
-  "name": "pyspelling",
-  "package": "pyspelling",
-  "version": "1.0.0",
-  "title": "مكتبة pyspelling — مكتبة pyspelling للغة APL للغة APL",
-  "description": "مكتبة pyspelling للغة APL. كلمات عربية للغة APL تلف حزمة pyspelling.",
-  "entry": "pyspelling_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyspelling"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyspelling"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyspelling"
+ "name": "pyspelling",
+ "package": "pyspelling",
+ "version": "1.0.0",
+ "title": "مكتبة pyspelling للغة APL",
+ "description": "مكتبة pyspelling للغة APL. كلمات عربية للغة APL تلف حزمة pyspelling.",
+ "entry": "pyspelling_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyspelling"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyspelling"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyspelling"
 }
